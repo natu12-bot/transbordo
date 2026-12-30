@@ -1,5 +1,5 @@
 // Transbordo: funciona sin conexión. Cambia VERSION en cada entrega.
-const VERSION = "transbordo-v3";
+const VERSION = "transbordo-v4";
 const CORE = ["./", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {

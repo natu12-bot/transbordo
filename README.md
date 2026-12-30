@@ -1,6 +1,6 @@
 # Transbordo
 
-Curso interactivo en español para aprender programación, bases de datos, web, Git y nube desde el celular. Incluye diagnóstico, simuladores, retos por nivel, repaso espaciado y exámenes.
+Curso interactivo en español para aprender programación, bases de datos, web, Git, nube, contenedores e IA desde el celular. Incluye diagnóstico, simuladores, retos por nivel, repaso espaciado y exámenes.
 
 ## Instalar en iPhone
 
